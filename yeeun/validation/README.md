@@ -14,4 +14,4 @@ python -m unittest discover -s yeeun/validation
 python yeeun/validation/forecast_benchmark.py ksm/nanji_hourly_modeling/nanji_hourly_model_dataset_2020_2026.csv --output benchmark.json
 ```
 
-테스트는 합성 시계열을 사용합니다. 원본 대용량 데이터 및 실시간 공공 API는 이 개선에서 실행 검증하지 않았습니다.
+테스트는 합성 시계열을 사용합니다. 저장소의 시간별 데이터로 실행한 결과와 한계는 [RESULTS.md](RESULTS.md)에 있습니다. 실시간 공공 API는 실행 검증하지 않았습니다.
